@@ -54,6 +54,7 @@ body{
   font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   color:var(--ink); background:var(--bg);
   font-size:15px; line-height:1.5; letter-spacing:-.012em;
+  word-break:keep-all; overflow-wrap:break-word;
   overflow-x:hidden; -webkit-font-smoothing:antialiased;
 }
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
@@ -87,7 +88,8 @@ input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appeara
 .hero-lead{margin-top:10px;font-size:13.5px;line-height:1.62;color:#b6c4d4;max-width:34em}
 .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px}
 .hstat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 12px;min-width:0}
-.hstat span{display:block;font-size:11px;color:#9fb0c3;letter-spacing:-.01em;white-space:nowrap}
+.hstat > span{display:block;font-size:11px;color:#9fb0c3;letter-spacing:-.01em;white-space:nowrap}
+.hstat strong span{display:inline}
 .hstat strong{display:block;margin-top:3px;font-size:16px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
 .hstat strong em{font-style:normal;font-size:12px;font-weight:700;color:#c7d3e0;margin-left:2px}
 .hstat .updated{font-size:13px}
